@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main(){
+    int page[10]={0},p;
+    scanf("%d",&p);
+    if(page[p]==0){
+        printf("Page Fault\n");
+        page[p]=1;
+        printf("Page loaded");
+    }
+    else printf("Page Hit");
+    return 0;
+}
