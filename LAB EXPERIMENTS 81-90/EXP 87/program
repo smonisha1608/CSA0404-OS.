@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int h,r[4],sum=0;
+    scanf("%d",&h);
+    for(int i=0;i<4;i++) scanf("%d",&r[i]);
+    for(int i=0;i<4;i++){
+        sum+=abs(h-r[i]);
+        h=r[i];
+    }
+    printf("Head movement: %d",sum);
+    return 0;
+}
