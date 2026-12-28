@@ -1,0 +1,8 @@
+linux Commnads
+sudo apt install nfs-kernel-server
+sudo mkdir -p /srv/share
+echo "/srv/share *(rw,sync,no_subtree_check)" | sudo tee -a /etc/exports
+sudo exportfs -ra
+sudo systemctl restart nfs-kernel-server
+Client Command
+sudo mount SERVER_IP:/srv/share /mnt
