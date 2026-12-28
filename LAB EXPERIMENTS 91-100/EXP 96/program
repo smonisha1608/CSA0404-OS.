@@ -1,0 +1,5 @@
+echo "Hello" > test.txt
+scp test.txt username@SERVER_IP:/home/username/
+ssh username@SERVER_IP
+cat test.txt
+exit
