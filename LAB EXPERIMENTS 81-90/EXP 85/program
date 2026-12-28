@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main(){
+    char a[50],b[50];int x=0,y=0;
+    scanf("%s%s",a,b);
+    for(int i=0;a[i];i++) x+=(unsigned char)a[i];
+    for(int i=0;b[i];i++) y+=(unsigned char)b[i];
+    printf("Checksum 1: %d\nChecksum 2: %d\n",x,y);
+    printf(x==y?"Checksums match":"Checksums differ");
+    return 0;
+}
