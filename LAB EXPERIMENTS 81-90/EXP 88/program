@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int h,r[4],used[4]={0},k,sum=0,min,d;
+    scanf("%d",&h);
+    for(int i=0;i<4;i++) scanf("%d",&r[i]);
+    for(int i=0;i<4;i++){
+        min=9999;
+        for(int j=0;j<4;j++)
+            if(!used[j]&&(d=abs(h-r[j]))<min){min=d;k=j;}
+        sum+=min;h=r[k];used[k]=1;
+    }
+    printf("Head movement: %d",sum);
+    return 0;
+}
