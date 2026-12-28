@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <fcntl.h>
+#include <unistd.h>
+int main(){
+    int fd=open("test.txt",O_CREAT|O_RDWR,0644);
+    struct flock l={0};
+    l.l_type=F_WRLCK;
+    fcntl(fd,F_SETLKW,&l);
+    printf("File locked\n");
+    l.l_type=F_UNLCK;
+    fcntl(fd,F_SETLK,&l);
+    printf("File unlocked");
+    close(fd);
+    return 0;
+}
