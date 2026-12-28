@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main(){
+    int a,p,o,f,pa;
+    scanf("%d",&a);
+    p=a/100;
+    o=a%100;
+    f=p+2;
+    pa=f*100+o;
+    printf("Physical Address: %d",pa);
+    return 0;
+}
