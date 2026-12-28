@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main(){
+    int h=50,r[]={10,20,60,90};
+    int fcfs=0,sstf=0,used[4]={0},pos=h,k,d;
+    for(int i=0;i<4;i++){fcfs+=abs(h-r[i]);h=r[i];}
+    for(int i=0;i<4;i++){
+        int min=9999;
+        for(int j=0;j<4;j++)
+            if(!used[j]&&(d=abs(pos-r[j]))<min){min=d;k=j;}
+        sstf+=min;pos=r[k];used[k]=1;
+    }
+    printf("FCFS: %d\nSSTF: %d\n",fcfs,sstf);
+    printf("SCAN: %d\nC-SCAN: %d\n",99-50+99-r[0],99-50+99+r[1]);
+    printf("LOOK: %d\nC-LOOK: %d",r[3]-50+r[3]-r[0],r[3]-50+r[3]-r[0]+r[1]-r[0]);
+    return 0;
+}
