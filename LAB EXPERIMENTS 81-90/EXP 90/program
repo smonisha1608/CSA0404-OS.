@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main(){
+    int h,r[4],t,k=0;
+    scanf("%d",&h);
+    for(int i=0;i<4;i++) scanf("%d",&r[i]);
+    for(int i=0;i<4;i++)
+        for(int j=i+1;j<4;j++)
+            if(r[i]>r[j]){t=r[i];r[i]=r[j];r[j]=t;}
+    while(k<4&&r[k]<h)k++;
+    printf("LOOK: %d\n",r[3]-h+r[3]-r[0]);
+    printf("C-LOOK: %d",r[3]-h+r[3]-r[0]+r[k-1]-r[0]);
+    return 0;
+}
