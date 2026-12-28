@@ -1,1 +1,11 @@
-
+#include <stdio.h>
+int main(){
+    int b[]={100,500,200},p,i;
+    scanf("%d",&p);
+    for(i=0;i<3;i++)
+        if(b[i]>=p){
+            printf("Block %d allocated",i+1);
+            break;
+        }
+    return 0;
+}
