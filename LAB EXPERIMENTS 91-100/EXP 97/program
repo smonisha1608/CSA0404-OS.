@@ -1,0 +1,6 @@
+script.sh
+#!/bin/bash
+date >> "$HOME/task.log"
+commands
+chmod +x script.sh
+crontab -e
