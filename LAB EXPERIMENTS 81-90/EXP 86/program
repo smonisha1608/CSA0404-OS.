@@ -1,0 +1,7 @@
+mkdir -p source backup restore
+echo "Hello" > source/file.txt
+cp -u source/* backup/
+cp backup/* restore/
+echo "Backup completed"
+echo "Restore completed"
+cat restore/file.txt
