@@ -1,0 +1,7 @@
+Dockerfile
+FROM alpine
+CMD ["echo","Hello Docker"]
+Commands
+docker build -t myapp .
+docker run myapp
+docker ps -a
