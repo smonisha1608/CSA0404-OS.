@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+    int h,r[4],min=9999,max=-1,left=0,right=0;
+    scanf("%d",&h);
+    for(int i=0;i<4;i++){
+        scanf("%d",&r[i]);
+        if(r[i]<min)min=r[i];
+        if(r[i]>max)max=r[i];
+        if(r[i]<h)left=1;
+        if(r[i]>h)right=1;
+    }
+    if(!left||!right)
+        printf("LOOK movement: %d",max-h);
+    else printf("Mixed request pattern");
+    return 0;
+}
