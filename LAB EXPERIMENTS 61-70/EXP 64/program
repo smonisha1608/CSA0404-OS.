@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main(){
+    int base=1000,limit=500,offset;
+    scanf("%d",&offset);
+    if(offset>=0&&offset<limit)
+        printf("Physical Address: %d",base+offset);
+    else
+        printf("Invalid address");
+    return 0;
+}
