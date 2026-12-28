@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main(){
+    int f[]={-1,-1,-1},t[]={-1,-1,-1},p[5],h,k,c=0;
+    for(int i=0;i<5;i++) scanf("%d",&p[i]);
+    for(int i=0;i<5;i++){
+        h=-1;k=0;
+        for(int j=0;j<3;j++){if(f[j]==p[i])h=j;if(t[j]<t[k])k=j;}
+        if(h==-1){h=k;f[h]=p[i];c++;}
+        t[h]=i;
+    }
+    printf("Frames: %d %d %d\nPage Faults: %d",f[0],f[1],f[2],c);
+    return 0;
+}
