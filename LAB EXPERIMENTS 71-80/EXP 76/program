@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <dirent.h>
+#include <sys/stat.h>
+#include <unistd.h>
+int main(){
+    mkdir("demo",0755);
+    DIR *d=opendir("demo");
+    struct dirent *e;
+    while((e=readdir(d))!=NULL) printf("%s\n",e->d_name);
+    closedir(d);
+    rmdir("demo");
+    printf("Directory deleted");
+    return 0;
+}
