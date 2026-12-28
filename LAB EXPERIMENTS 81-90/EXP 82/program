@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    int n;
+    scanf("%d",&n);
+    printf("Contiguous: %d access\n",1);
+    printf("Linked: %d accesses\n",n);
+    printf("Indexed: %d accesses\n",2);
+    return 0;
+}
