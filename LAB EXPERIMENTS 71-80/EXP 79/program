@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    int start,n;
+    scanf("%d%d",&start,&n);
+    printf("Allocated blocks: ");
+    for(int i=0;i<n;i++)
+        printf("%d ",start+i);
+    return 0;
+}
