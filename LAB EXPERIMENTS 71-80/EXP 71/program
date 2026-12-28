@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main(){
+    int p[5],f[3],t[3],h,k,c,next,far;
+    for(int i=0;i<5;i++) scanf("%d",&p[i]);
+    for(int a=0;a<3;a++){
+        for(int j=0;j<3;j++){f[j]=-1;t[j]=-1;}
+        c=0;
+        for(int i=0;i<5;i++){
+            h=-1;k=0;far=-1;
+            for(int j=0;j<3;j++) if(f[j]==p[i]) h=j;
+            if(h!=-1){if(a==1)t[h]=i;continue;}
+            for(int j=0;j<3;j++){
+                if(a<2){if(t[j]<t[k])k=j;}
+                else{for(next=i+1;next<5&&p[next]!=f[j];next++);if(next>far){far=next;k=j;}}
+            }
+            f[k]=p[i];t[k]=i;c++;
+        }
+        printf("%s Faults: %d\n",a==0?"FIFO":a==1?"LRU":"Optimal",c);
+    }
+    return 0;
+}
