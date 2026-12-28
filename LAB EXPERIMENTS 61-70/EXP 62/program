@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main(){
+    int t[]={3,5,2,7},a,p,o;
+    scanf("%d",&a);
+    p=a/100;
+    o=a%100;
+    if(p>=0&&p<4)
+        printf("Physical Address: %d",t[p]*100+o);
+    else printf("Invalid address");
+    return 0;
+}
