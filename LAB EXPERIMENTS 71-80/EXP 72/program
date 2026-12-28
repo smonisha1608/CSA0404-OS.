@@ -6,7 +6,7 @@ int main(){
     printf("New page: ");
     scanf("%d",&p);
     if(s==1) k=2;
-    else if(s==2) k=0;
+    else if(s==2) k=0
     else return 0;
     f[k]=p;
     printf("P1: %d %d\n",f[0],f[1]);
