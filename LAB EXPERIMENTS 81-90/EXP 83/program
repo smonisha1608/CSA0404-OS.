@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <sys/stat.h>
+#include <fcntl.h>
+#include <unistd.h>
+int main(){
+    int fd=open("test.txt",O_CREAT|O_WRONLY,0644);
+    close(fd);
+    struct stat s;
+    stat("test.txt",&s);
+    printf("Inode: %lu\n",(unsigned long)s.st_ino);
+    printf("Size: %ld",(long)s.st_size);
+    return 0;
+}
